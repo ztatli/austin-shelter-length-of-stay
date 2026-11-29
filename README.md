@@ -94,6 +94,7 @@ python src/clean.py
 ├── images/                  # dashboard screenshots
 ├── src/
 │   └── clean.py
+├── LICENSE
 ├── requirements.txt
 └── README.md
 ```
@@ -103,6 +104,12 @@ python src/clean.py
 - Breed and colour are recorded by shelter staff based on the animal's appearance.
 - The data ends in 2018 and may not reflect current shelter practice.
 - The analysis compares medians between groups. It does not control for overlapping factors: for example, many unnamed cats are also very young kittens.
+
+## License
+
+The code and documentation in this repository are released under the [MIT License](LICENSE).
+
+The data is not covered by this license. It comes from the Austin Animal Center open data published by the City of Austin, and its use is subject to the original source's terms. `data/processed/shelter_stays.csv` is a cleaned derivative of that data.
 
 ---
 
