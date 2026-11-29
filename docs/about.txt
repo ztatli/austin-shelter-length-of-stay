@@ -1,0 +1,24 @@
+Which animals stay longest at the shelter, and why?
+
+This dashboard looks at 72,115 stays of dogs and cats at the Austin Animal Center (Texas, USA), one of the largest no-kill municipal shelters in the United States. It covers intakes from October 2013 to December 2017.
+
+Each stay is measured from the moment the animal arrived to the moment it left. Stays are compared by species, age, breed, colour, sex, intake reason, health at intake and how the stay ended.
+
+KEY FINDINGS
+•  The typical stay is short: a median of 5 days. About 1 in 5 cats and 1 in 8 dogs stay 30 days or more.
+•  The strongest driver is getting ready for adoption. Cats that were spayed or neutered in the shelter stayed a median of 24 days, compared with 2 days for cats that were not. Adopted cats stayed a median of 25 days.
+•  Pit bull–type dogs (8 days vs 5) and senior cats (8 days vs 6 for all cats) stay longer.
+•  Black dogs do not stay longer. Black cats stay somewhat longer (6.9 vs 5.4 days).
+
+DATA AND METHOD
+•  Source: Austin Animal Center intake and outcome records, published as open data by the City of Austin and shared on Kaggle ("Austin Animal Center Shelter Intakes and Outcomes", aaronschlegel).
+•  Cleaning in Python, then Google Sheets, then Looker Studio.
+•  Excluded: wildlife, birds and other species (mostly same-day bats) and 10 records with no outcome.
+•  Intakes from January to March 2018 are left out of the default view. The data was collected in April 2018, so animals that arrived in early 2018 and were still in the shelter are missing, which makes those stays look shorter than they were.
+
+CAVEATS
+•  These are associations, not causes. Animals that will be adopted stay longer partly because the shelter prepares them for adoption.
+•  Breed and colour are recorded by shelter staff based on appearance.
+•  The data ends in 2018 and may not reflect current shelter practice.
+
+Author: Zehra Tatli  ·  GitHub: github.com/ztatli/austin-shelter-length-of-stay

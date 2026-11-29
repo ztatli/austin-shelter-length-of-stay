@@ -1,0 +1,22 @@
+Term,Definition,How it is calculated
+Adoption rate,Share of stays that ended in adoption.,adoptions / all stays
+Age group,Age of the animal at intake.,"Baby < 6 months | Young 6 months-2 years | Adult 2-7 years | Senior 7+ years"
+Average LOS,Shown for reference only; pulled up by a few very long stays.,AVG(los_days)
+Black,The primary colour is black.,colour = Black
+Breed,"First breed listed in the record, without ""Mix"". Breeds with fewer than 100 stays, or outside the 15 most common per species, are grouped as Other.","""Labrador Retriever/Pit Bull Mix"" -> Labrador Retriever"
+Colour,"First colour word in the record. Colours with fewer than 100 stays, or outside the 10 most common per species, are grouped as Other.","""Black Tabby/White"" -> Black"
+Euthanasia rate,Share of stays that ended in euthanasia.,euthanasias / all stays
+Has name,The animal had a name in the outcome record.,name is not empty
+Length of stay (bands),Length of stay grouped into five bands.,"< 1 day | 1-6 days | 1-4 weeks | 1-3 months | 3+ months"
+Length of stay (LOS),"Time between intake and outcome, in days, including fractions of a day.",outcome date-time minus intake date-time
+Live release rate,"Share of stays that ended alive: adoption, return to owner or transfer to a partner organisation.",(adoptions + returns to owner + transfers) / all stays
+Long stay,A stay of 30 days or more.,los_days >= 30
+Long-stay rate,Share of stays that were long stays.,long stays / all stays
+Median LOS,"The middle length of stay: half of the stays were shorter, half were longer. Used instead of the average because a few stays last more than a year and pull the average up.",MEDIAN(los_days)
+Outcome detail,"Extra detail on the outcome, e.g. Foster, Partner, Suffering. (none) means no detail was recorded.",As recorded by the shelter
+Pit bull type,"The breed text contains ""Pit Bull"" in any position.","breed contains ""Pit Bull"""
+Repeat visit,The animal's second or later stay at the shelter.,visit number > 1
+Stay,"One period an animal spent in the shelter, from intake to outcome. An animal that came back three times counts as three stays.",One row in the data
+Stays,Number of stays in the current selection.,COUNT(stay_id)
+Sterilized during stay,"The animal arrived intact and left spayed or neutered, meaning it had surgery during the stay.",sex at intake = Intact AND sex at outcome = Spayed/Neutered
+Unique animals,Number of distinct animals in the current selection.,COUNT_DISTINCT(animal_id)
